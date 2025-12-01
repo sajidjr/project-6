@@ -1,0 +1,18 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+  overflow-x: hidden;
+}
+.carousel-item img{
+  height: 80vh;
+  width: 100%;
+}
+.card-body img{
+ min-width: 150px !important;
+ min-height: 150px !important;
+ object-fit: cover;
+
+}
